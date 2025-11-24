@@ -1,0 +1,17 @@
+.burger{
+    background-image: url(../img/c.jpg);
+    height: 91vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.burger h3{
+    padding-top: 35vh;
+    color: blue;
+    font-size: 8vh;
+    font-weight: bold;
+}
+.burger p{
+    color: purple;
+    font-size: 5vh;
+    font-weight: bold;
+}
